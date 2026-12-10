@@ -11,18 +11,17 @@
 
 <br>
 
-<a href="https://wa.me/noor.alqlob" style="background:#25D366; color:white; padding:15px 35px; text-decoration:none; border-radius:30px; font-size:20px; font-weight:bold; display:inline-block; margin:5px;">واتساب 💬<br>https://wa.me/noor.alqlob</a>
+<a href="https://wa.me/noor.alqlob" style="background:#25D366; color:white; padding:18px 40px; text-decoration:none; border-radius:30px; font-size:22px; font-weight:bold; display:inline-block; margin:5px;">للتواصل واتساب 💬</a>
 <br><br>
-<a href="https://t.me/rmazyomr" style="background:#0088cc; color:white; padding:15px 35px; text-decoration:none; border-radius:30px; font-size:20px; font-weight:bold; display:inline-block; margin:5px;">تيليجرام ✈️<br>https://t.me/rmazyomr</a>
+<a href="https://t.me/rmazyomr" style="background:#0088cc; color:white; padding:18px 40px; text-decoration:none; border-radius:30px; font-size:22px; font-weight:bold; display:inline-block; margin:5px;">للتواصل تيليجرام ✈️</a>
 
 <br><br>
-<h2 style="color:#FFD700;">📩 ارسل سؤالك واستفسارك عبر البريد الإلكتروني مباشرة</h2>
-<p>سوف يصلنا على: ltp100g@gmail.com</p>
+<h2 style="color:#FFD700;">📩 ارسل سؤالك واستفسارك</h2>
+<p>اكتب اسمك ونوع سؤالك وسوف نرد عليك بأقرب وقت</p>
 
 <form action="https://formsubmit.co/ltp100g@gmail.com" method="POST" style="background:white; color:black; padding:20px; border-radius:20px; max-width:420px; margin:auto; text-align:right;">
 <label>اسمك:</label>
 <input type="text" name="الاسم" placeholder="اكتب اسمك هنا" required style="width:95%; padding:12px; margin:8px 0; border-radius:10px; border:1px solid #ccc;">
-
 <label>نوع السؤال:</label>
 <select name="نوع_السؤال" style="width:100%; padding:12px; margin:8px 0; border-radius:10px; border:1px solid #ccc;">
 <option>استفسار عام</option>
@@ -32,10 +31,17 @@
 <option>شكوى</option>
 <option>أخرى</option>
 </select>
-
 <label>سؤالك واستفسارك:</label>
 <textarea name="السؤال" placeholder="اكتب سؤالك هنا..." required style="width:95%; padding:12px; margin:8px 0; border-radius:10px; border:1px solid #ccc; height:110px;"></textarea>
-
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
-<button type="submit" style="background:#
+<input type="submit" value="ارسال السؤال 📤" style="background:#FFD700; color:black; padding:15px 30px; border:none; border-radius:20px; font-size:19px; font-weight:bold; width:100%;">
+</form>
+
+<br><br><br>
+<hr style="border:1px solid #333; width:80%;">
+<p style="font-size:20px; color:#FFD700; font-weight:bold;">الصلاة عماد الدين، حافظ عليها في أوقاتها 🕌</p>
+<p style="font-size:17px;">دمتم بخير وعافية ❤️</p>
+
+</body>
+</html>
