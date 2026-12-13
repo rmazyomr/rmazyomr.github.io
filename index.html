@@ -1,199 +1,156 @@
-
 <html>
 <head>
-<title>رمزي عمر أبو مشاري</title>
+<title>المنصة الإسلامية-ي</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body style="text-align:center; font-family:Arial; background:#0f0f1a; color:white; padding:20px; direction:rtl;">
 
-<h1 style="color:#FFD700; font-size:28px;">مرحباً بك في موقعنا الرسمي</h1>
-<h2 style="font-size:22px;">مرحباً بك ضيفنا الكريم في موقع رمزي عمر أبو مشاري</h2>
-<p style="font-size:19px;">نورت موقعنا الرسمي رمزي عمر</p>
-<p style="font-size:19px;">نقدم لك تواصل معنا في جميع التطبيقات التاليه 👇🏻</p>
-
-<h2 style="color:#FFD700;">للتواصل</h2>
-<a href="https://wa.me/967776361401" style="background:#25D366; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">💬 واتساب</a>
-<a href="https://t.me/rmazyomr" style="background:#0088cc; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">✈️ تيليجرام</a>
-<a href="https://www.tiktok.com/@rmazyomr" style="background:#000; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto; border:1px solid #fff;">🎵 تيك توك</a>
-<a href="https://www.facebook.com/rmazyomr" style="background:#1877F2; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">👍 فيسبوك</a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rmazyomr@gmail.com&su=رسالة لفريق الدعم الفني" style="background:#D93025; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">📧 التواصل مع فريق الدعم</a>
+<h1 style="color:#FFD700; font-size:30px;">مرحباً بك في موقع المنصة الإسلامية</h1>
+<h2 style="font-size:22px;">تم تصميم هذه المنصة بواسطة رمزي عمر أبو مشاري</h2>
+<p style="font-size:19px; color:#FFD700;">الدال على الخير كفاعله</p>
 
 <br><hr style="border:1px solid #333; width:85%;"><br>
 
-<h2 style="color:#FFD700; font-size:26px;">🕌 منصة الفتح الإسلامية</h2>
-<p style="font-size:14px; color:#ccc;">المحتوى من منصة الفتح - مجاني مع ذكر المصدر</p>
-
-<!-- آية الكرسي -->
+<!-- القران الكريم -->
 <div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
-<h3>📖 آية الكرسي</h3>
-<p id="kursi" style="font-size:23px; line-height:2;">جاري التحميل...</p>
-</div>
-
-<!-- مواقيت الصلاة -->
-<div style="background:#1a1a2e; padding:20px; border-radius:20px; max-width:560px; margin:15px auto;">
-<h3 style="color:#FFD700; margin:0;">🕋 مواقيت الصلاة - تريم، حضرموت</h3>
-<p id="prayer" style="font-size:18px; line-height:2;">جاري التحميل...</p>
-<button onclick="loadPrayer()" style="background:#FFD700; color:black; padding:9px 22px; border:none; border-radius:20px; font-weight:bold;">تحديث 🔄</button>
-</div>
-
-<!-- المصحف + الصوت -->
-<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
-<h3>📖 المصحف الكريم</h3>
+<h3 style="font-size:24px;">📖 القرآن الكريم</h3>
 <label>اختر السورة:</label><br>
 <select id="surahList" onchange="loadSurah()" style="width:95%; padding:12px; margin:10px 0; border-radius:10px; font-size:18px;">
 <option value="1">1 - الفاتحة</option>
 </select>
-
-<h3 style="margin-top:20px;">🎧 استمع للسورة</h3>
-<audio id="player" controls style="width:100%;">
-<source id="audioSource" src="" type="audio/mpeg">
-متصفحك لا يدعم تشغيل الصوت
-</audio>
-<p style="font-size:13px; color:#888;">اضغط تشغيل لسماع السورة المختارة</p>
-
 <div id="surahContent" style="font-size:24px; line-height:2.2; margin-top:15px; text-align:right; direction:rtl;">اختر سورة لعرض آياتها هنا</div>
-</div>
-
-<!-- حديث + دعاء -->
-<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
-<h3>🕌 حديث اليوم</h3>
-<p id="hadith" style="font-size:19px; line-height:1.8;">جاري التحميل...</p>
-<button onclick="loadHadith()" style="background:#0f0f1a; color:#FFD700; padding:10px 25px; border:none; border-radius:20px; font-weight:bold;">حديث جديد 🔄</button>
-</div>
-
-<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
-<h3>🤲 دعاء اليوم</h3>
-<p id="dua" style="font-size:19px; line-height:1.8;">جاري التحميل...</p>
-<button onclick="loadDua()" style="background:#0f0f1a; color:#FFD700; padding:10px 25px; border:none; border-radius:20px; font-weight:bold;">دعاء جديد 🔄</button>
 </div>
 
 <!-- أسماء الله الحسنى -->
 <div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
-<h3>✨ أسماء الله الحسنى</h3>
-<div id="asmaa" style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">جاري التحميل...</div>
+<h3 style="font-size:24px;">✨ أسماء الله الحسنى</h3>
+<div id="asmaa" style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;"></div>
 </div>
 
+<!-- أذكار الصباح -->
+<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
+<h3 style="font-size:24px;">🌅 أذكار الصباح</h3>
+<label>اختر الذكر:</label><br>
+<select id="sabahSelect" onchange="showSabah()" style="width:95%; padding:12px; margin:10px 0; border-radius:10px; font-size:18px;"></select>
+<div id="sabahContent" style="font-size:21px; line-height:2; margin-top:10px; text-align:right;"></div>
+</div>
+
+<!-- أذكار المساء -->
+<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
+<h3 style="font-size:24px;">🌙 أذكار المساء</h3>
+<label>اختر الذكر:</label><br>
+<select id="masaaSelect" onchange="showMasaa()" style="width:95%; padding:12px; margin:10px 0; border-radius:10px; font-size:18px;"></select>
+<div id="masaaContent" style="font-size:21px; line-height:2; margin-top:10px; text-align:right;"></div>
+</div>
+
+<!-- الأدعية -->
+<div style="background:white; color:black; padding:20px; border-radius:20px; max-width:560px; margin:15px auto; text-align:center;">
+<h3 style="font-size:24px;">🤲 الأدعية</h3>
+<label>اختر الدعاء:</label><br>
+<select id="duaSelect" onchange="showDua()" style="width:95%; padding:12px; margin:10px 0; border-radius:10px; font-size:18px;"></select>
+<div id="duaContent" style="font-size:21px; line-height:2; margin-top:10px; text-align:right;"></div>
+</div>
+
+<br><hr style="border:1px solid #333; width:85%;"><br>
+
+<!-- التواصل - في الأخير -->
+<h2 style="color:#FFD700;">للتواصل معنا 👇🏻</h2>
+<p style="font-size:19px;">نقدم لك تواصل معنا في جميع التطبيقات التاليه</p>
+<a href="https://wa.me/967735305965" style="background:#25D366; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">💬 واتساب</a>
+<a href="https://t.me/rmazyomr" style="background:#0088cc; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">✈️ تيليجرام</a>
+<a href="https://www.tiktok.com/@rmazyomr" style="background:#000; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto; border:1px solid #fff;">🎵 تيك توك</a>
+<a href="https://www.facebook.com/rmazyomr" style="background:#1877F2; color:white; padding:16px 30px; text-decoration:none; border-radius:30px; font-size:21px; font-weight:bold; display:block; max-width:320px; margin:10px auto;">👍 فيسبوك</a>
+
 <script>
-// آية الكرسي
-async function loadKursi(){
-  try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/ayah/2/255');
-    let d = await r.json();
-    let a = d.data || d;
-    document.getElementById('kursi').innerText = a.text || a.ayah || JSON.stringify(a);
-  }catch(e){ document.getElementById('kursi').innerText = 'تعذر التحميل'; }
-}
-
-// مواقيت الصلاة - تريم
-async function loadPrayer(){
-  try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/prayer-times?lat=15.957&lon=48.776&method=4&tz=Asia/Aden');
-    let d = await r.json();
-    let p = d.data || d;
-    let t = p.timings || p;
-    if(t.Fajr){
-      document.getElementById('prayer').innerHTML = 'الفجر: ' + t.Fajr + '<br>الشروق: ' + t.Sunrise + '<br>الظهر: ' + t.Dhuhr + '<br>العصر: ' + t.Asr + '<br>المغرب: ' + t.Maghrib + '<br>العشاء: ' + t.Isha;
-    } else {
-      document.getElementById('prayer').innerText = JSON.stringify(p);
-    }
-  }catch(e){ document.getElementById('prayer').innerText = 'تعذر تحميل مواقيت الصلاة'; }
-}
-
-// قائمة السور
 async function loadSurahsList(){
   try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/surahs.json');
+    let r = await fetch('https://api.alquran.cloud/v1/surah');
     let d = await r.json();
-    let list = d.data || d.surahs || d;
+    let list = d.data;
     let sel = document.getElementById('surahList');
     sel.innerHTML = '';
-    if(Array.isArray(list)){
-      list.forEach(function(s){
-        let num = s.number || s.id;
-        let name = s.name || s.arabicName || s.title || ('سورة ' + num);
-        let opt = document.createElement('option');
-        opt.value = num;
-        opt.text = num + ' - ' + name;
-        sel.appendChild(opt);
-      });
-    }
+    list.forEach(function(s){
+      let opt = document.createElement('option');
+      opt.value = s.number;
+      opt.text = s.number + ' - ' + s.name;
+      sel.appendChild(opt);
+    });
     loadSurah();
   }catch(e){}
 }
-
-// تحميل سورة + صوتها
 async function loadSurah(){
   let num = document.getElementById('surahList').value;
-  if(!num) return;
   document.getElementById('surahContent').innerText = 'جاري تحميل السورة...';
-  // الصوت
-  let player = document.getElementById('player');
-  let src = document.getElementById('audioSource');
-  let padded = String(num).padStart(3,'0');
-  src.src = 'https://alfathplatform.vercel.app/api/v1/reciters/' + padded + '.mp3';
-  player.load();
   try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/surah/' + num);
+    let r = await fetch('https://api.alquran.cloud/v1/surah/' + num);
     let d = await r.json();
-    let s = d.data || d;
-    let ayahs = s.ayahs || s.ayat || s;
+    let ayahs = d.data.ayahs;
     let html = '';
-    if(Array.isArray(ayahs)){
-      ayahs.forEach(function(a){
-        let txt = a.text || a.ayah || a;
-        html += txt + ' ﴿' + (a.numberInSurah || a.number || '') + '﴾ ';
-      });
-      document.getElementById('surahContent').innerHTML = html;
-    } else {
-      document.getElementById('surahContent').innerText = JSON.stringify(s);
-    }
+    if(d.data.number != 1 && d.data.number != 9){ html += 'بسم الله الرحمن الرحيم<br><br>'; }
+    ayahs.forEach(function(a){ html += a.text + ' ﴿' + a.numberInSurah + '﴾ '; });
+    document.getElementById('surahContent').innerHTML = html;
   }catch(e){ document.getElementById('surahContent').innerText = 'تعذر تحميل السورة'; }
 }
-
-// حديث
-async function loadHadith(){
-  try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/random/hadith');
-    let d = await r.json();
-    let h = d.data || d;
-    document.getElementById('hadith').innerText = h.text || h.hadith || JSON.stringify(h);
-  }catch(e){ document.getElementById('hadith').innerText = 'تعذر التحميل'; }
-}
-
-// دعاء
-async function loadDua(){
-  try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/random/dua');
-    let d = await r.json();
-    let x = d.data || d;
-    document.getElementById('dua').innerText = x.text || x.dua || JSON.stringify(x);
-  }catch(e){ document.getElementById('dua').innerText = 'تعذر التحميل'; }
-}
-
-// أسماء الله الحسنى
-async function loadAsmaa(){
-  try{
-    let r = await fetch('https://alfathplatform.vercel.app/api/v1/asmaa.json');
-    let d = await r.json();
-    let list = d.data || d.asmaa || d;
-    let html = '';
-    if(Array.isArray(list)){
-      list.forEach(function(item){
-        let name = item.name || item.arabic || item;
-        html += '<span style="background:#0f0f1a; color:#FFD700; padding:8px 14px; border-radius:15px; font-size:18px;">' + name + '</span>';
-      });
-    } else { html = JSON.stringify(list); }
-    document.getElementById('asmaa').innerHTML = html;
-  }catch(e){ document.getElementById('asmaa').innerText = 'تعذر التحميل'; }
-}
-
-loadKursi(); loadPrayer(); loadSurahsList(); loadHadith(); loadDua(); loadAsmaa();
+let asmaaList = ["الله","الرحمن","الرحيم","الملك","القدوس","السلام","المؤمن","المهيمن","العزيز","الجبار","المتكبر","الخالق","البارئ","المصور","الغفار","القهار","الوهاب","الرزاق","الفتاح","العليم","القابض","الباسط","الخافض","الرافع","المعز","المذل","السميع","البصير","الحكم","العدل","اللطيف","الخبير","الحليم","العظيم","الغفور","الشكور","العلي","الكبير","الحفيظ","المقيت","الحسيب","الجليل","الكريم","الرقيب","المجيب","الواسع","الحكيم","الودود","المجيد","الباعث","الشهيد","الحق","الوكيل","القوي","المتين","الولي","الحميد","المحصي","المبدئ","المعيد","المحيي","المميت","الحي","القيوم","الواجد","الماجد","الواحد","الصمد","القادر","المقتدر","المقدم","المؤخر","الأول","الآخر","الظاهر","الباطن","الوالي","المتعالي","البر","التواب","المنتقم","العفو","الرؤوف","مالك الملك","ذو الجلال والإكرام","المقسط","الجامع","الغني","المغني","المانع","الضار","النافع","النور","الهادي","البديع","الباقي","الوارث","الرشيد","الصبور"];
+let asmaaHtml = '';
+asmaaList.forEach(function(n){ asmaaHtml += '<span style="background:#0f0f1a; color:#FFD700; padding:8px 14px; border-radius:15px; font-size:18px;">' + n + '</span>'; });
+document.getElementById('asmaa').innerHTML = asmaaHtml;
+let sabah = [
+{ t:"آية الكرسي - مرة واحدة", c:"اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ" },
+{ t:"سورة الإخلاص - 3 مرات", c:"قُلْ هُوَ اللَّهُ أَحَدٌ (1) اللَّهُ الصَّمَدُ (2) لَمْ يَلِدْ وَلَمْ يُولَدْ (3) وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ (4) - تُقرأ 3 مرات" },
+{ t:"سورة الفلق - 3 مرات", c:"قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2) وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ (3) وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4) وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (5) - تُقرأ 3 مرات" },
+{ t:"سورة الناس - 3 مرات", c:"قُلْ أَعُوذُ بِرَبِّ النَّاسِ (1) مَلِكِ النَّاسِ (2) إِلَٰهِ النَّاسِ (3) مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6) - تُقرأ 3 مرات" },
+{ t:"أصبحنا وأصبح الملك لله", c:"أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ" },
+{ t:"سيد الاستغفار", c:"اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ" },
+{ t:"سبحان الله وبحمده - 100 مرة", c:"سُبْحَانَ اللَّهِ وَبِحَمْدِهِ - تُقال 100 مرة" },
+{ t:"لا إله إلا الله وحده - 100 مرة", c:"لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ - 100 مرة" },
+{ t:"اللهم بك أصبحنا", c:"اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ" },
+{ t:"يا حي يا قيوم", c:"يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ" }
+];
+let sabahSel = document.getElementById('sabahSelect');
+sabah.forEach(function(item, i){ let o=document.createElement('option'); o.value=i; o.text=item.t; sabahSel.appendChild(o); });
+function showSabah(){ let i=sabahSel.value; document.getElementById('sabahContent').innerText = sabah[i].c; }
+showSabah();
+let masaa = [
+{ t:"آية الكرسي - مرة واحدة", c:"اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ" },
+{ t:"سورة الإخلاص - 3 مرات", c:"قُلْ هُوَ اللَّهُ أَحَدٌ (1) اللَّهُ الصَّمَدُ (2) لَمْ يَلِدْ وَلَمْ يُولَدْ (3) وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ (4) - تُقرأ 3 مرات" },
+{ t:"سورة الفلق - 3 مرات", c:"قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2) وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ (3) وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4) وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (5) - تُقرأ 3 مرات" },
+{ t:"سورة الناس - 3 مرات", c:"قُلْ أَعُوذُ بِرَبِّ النَّاسِ (1) مَلِكِ النَّاسِ (2) إِلَٰهِ النَّاسِ (3) مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6) - تُقرأ 3 مرات" },
+{ t:"أمسينا وأمسى الملك لله", c:"أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ" },
+{ t:"سيد الاستغفار", c:"اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ" },
+{ t:"أعوذ بكلمات الله التامات - 3 مرات", c:"أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ - 3 مرات" },
+{ t:"بسم الله الذي لا يضر - 3 مرات", c:"بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ - 3 مرات" },
+{ t:"اللهم بك أمسينا", c:"اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ" },
+{ t:"حسبي الله لا إله إلا هو - 7 مرات", c:"حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ - 7 مرات" }
+];
+let masaaSel = document.getElementById('masaaSelect');
+masaa.forEach(function(item, i){ let o=document.createElement('option'); o.value=i; o.text=item.t; masaaSel.appendChild(o); });
+function showMasaa(){ let i=masaaSel.value; document.getElementById('masaaContent').innerText = masaa[i].c; }
+showMasaa();
+let duas = [
+{ t:"دعاء الرزق", c:"اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ" },
+{ t:"دعاء تفريج الهم", c:"اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ" },
+{ t:"دعاء الشفاء", c:"اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا" },
+{ t:"دعاء الوالدين", c:"رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا" },
+{ t:"دعاء قبل النوم", c:"بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا" },
+{ t:"دعاء الاستيقاظ", c:"الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ" },
+{ t:"دعاء السفر", c:"سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى" },
+{ t:"دعاء دخول البيت", c:"بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا" },
+{ t:"دعاء للمريض", c:"أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ - 7 مرات" },
+{ t:"دعاء النجاح", c:"اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا" },
+{ t:"دعاء المغفرة", c:"رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ" },
+{ t:"دعاء الزواج والذرية", c:"رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا" }
+];
+let duaSel = document.getElementById('duaSelect');
+duas.forEach(function(item, i){ let o=document.createElement('option'); o.value=i; o.text=item.t; duaSel.appendChild(o); });
+function showDua(){ let i=duaSel.value; document.getElementById('duaContent').innerText = duas[i].c; }
+showDua();
+loadSurahsList();
 </script>
 
 <br>
 <p style="font-size:20px; color:#FFD700; font-weight:bold;">الصلاة عماد الدين، حافظ عليها في أوقاتها 🕌</p>
 <p style="font-size:17px;">دمتم بخير وعافية ❤️</p>
-<p style="font-size:13px; color:#aaa;">المحتوى الإسلامي من منصة الفتح https://alfathplatform.vercel.app</p>
 
 </body>
-  </html>
+</html>
